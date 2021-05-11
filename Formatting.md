@@ -201,7 +201,7 @@ Indent by using 2 spaces.
 
 ```
 const isBlue = (color) => { 
-  return color == 'blue'
+  return color === 'blue'
 }
 ```
 

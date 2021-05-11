@@ -130,7 +130,7 @@ text-indent: 2em;
 
 ## Indentation
 
-Indent all block content.
+Indent all block content by using 2 spaces.
 
 ```
 @media screen {
@@ -178,3 +178,53 @@ Use single ('') rather than double ("") quotation marks for attribute selectors 
 ---
 
 # JavaScript
+
+## Capitalization
+
+Use camelCase for variables and functions and use pascalCase for classes.
+
+```
+const isApple = (fruit) => {}
+
+class Fruit {
+  constructor() {}
+}
+```
+
+## Indentation
+
+Indent by using 2 spaces.
+
+```
+const isBlue = (color) => { 
+  return color == 'blue'
+}
+```
+
+## Variables
+
+Use ES6 variable declaration. Use `const` or `let` instead of `var`.
+
+```
+// Not recommended
+var animal = 'dog'
+
+// Recommended 
+const animal = 'cat'
+
+// Recommended
+let animal = 'bird'
+animal = 'fish'
+```
+
+## Functions
+
+Use ES6 arrow functions wherever possible.
+
+```
+// Not recommended
+function openWindow() {}
+
+// Recommended
+const closeWindow = () => {}
+```

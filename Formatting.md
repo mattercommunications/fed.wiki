@@ -1,6 +1,7 @@
 * [General](#General)
 * [HTML](#HTML)
 * [CSS](#CSS)
+* [JavaScript](#JavaScript)
 
 # General 
 
@@ -102,7 +103,7 @@ Use shorthand properties where possible.
 ```
 /* Not recommended */
 .spaceship {
-  background-image: url("./spaceship.png");
+  background-image: url('./spaceship.png');
   background-position: center;
   background-repeat: no-repeat;
   background-size: contain;
@@ -110,7 +111,7 @@ Use shorthand properties where possible.
 
 /* Recommended */
 .spaceship {
-  background: center / contain no-repeat url("./spaceship.png");
+  background: center / contain no-repeat url('./spaceship.png');
 }
 ```
 
@@ -174,4 +175,6 @@ body {
 
 Use single ('') rather than double ("") quotation marks for attribute selectors and property values.
 
-Do not use quotation marks in URI values (url()).
+---
+
+# JavaScript

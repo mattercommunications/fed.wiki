@@ -30,6 +30,10 @@ Only use lowercase.
 
 All code has to be lowercase: This applies to HTML element names, attributes, attribute values (unless text/CDATA), CSS selectors, properties, and property values (with the exception of strings).
 
+## Naming Conventions
+
+Use easily understandable names. It's better to be long and overt than short and confusing. 
+
 ## Trailing Whitespace
 
 Remove trailing whitespace.
@@ -203,7 +207,9 @@ const isBlue = (color) => {
 
 ## Variables
 
-Use ES6 variable declaration. Use `const` or `let` instead of `var`.
+Use ES6 variable declarations, use `const` or `let` instead of `var`.
+
+Only declare one variable per line.
 
 ```
 // Not recommended
@@ -228,3 +234,7 @@ function openWindow() {}
 // Recommended
 const closeWindow = () => {}
 ```
+
+## Quotation Marks
+
+Use single ('') rather than double ("") quotation marks for string.

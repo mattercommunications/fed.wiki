@@ -1,3 +1,3 @@
 * [Tools](https://github.com/mattercommunications/fed/wiki/Tools)
-* [Styleguide](https://github.com/mattercommunications/fed/wiki//Styleguide)
+* [Coding Guidelines](https://github.com/mattercommunications/fed/wiki//Coding-Guidelines)
 * [GitHub](https://github.com/mattercommunications/fed/wiki//GitHub)

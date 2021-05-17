@@ -2,6 +2,7 @@
 * [HTML](#HTML)
 * [CSS](#CSS)
 * [JavaScript](#JavaScript)
+* [GitHub](#GitHub)
 
 # General 
 

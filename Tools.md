@@ -42,6 +42,10 @@ $ composer -V
 $ brew install yarn
 ```
 
+# Prepros
+
+Download from [here](https://prepros.io/downloads). Follow the installation instructions.
+
 # MAMP Pro
 
 Download from [here](https://www.mamp.info/en/downloads/). Follow the installation instructions.

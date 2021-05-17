@@ -85,8 +85,12 @@ Instead of presentational or cryptic names, always use ID and class names that r
 .video {}
 
 /* Recommended: generic */
-.text-right {}
+.text--right {}
 ```
+
+## BEM
+
+All custom classes should be written using [BEM](http://getbem.com/introduction/) syntax.
 
 ## Type Selectors
 
@@ -160,7 +164,7 @@ h3 {
 
 ## Rule Separation
 
-Separate rules by new lines.
+Separate rules with new lines.
 
 Always put a blank line (two line breaks) between rules. 
 

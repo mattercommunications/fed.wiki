@@ -2,6 +2,7 @@
 * [HTML](#HTML)
 * [CSS](#CSS)
 * [JavaScript](#JavaScript)
+* [Accessibility](#Accessibility) 
 
 # General 
 
@@ -242,3 +243,7 @@ const closeWindow = () => {}
 ## Quotation Marks
 
 Use single ('') rather than double ("") quotation marks for string.
+
+# Accessibility
+
+While not always tasked to a FED, we should be aware of [standards and best-practices](https://www.w3.org/TR/WCAG20/) (WCAG A). 

@@ -53,3 +53,7 @@ Download from [here](https://www.mamp.info/en/downloads/). Follow the installati
 # Text Editor(s)
 
 We recommend [Visual Studio Code](https://code.visualstudio.com/download) or [Atom](https://atom.io/).
+
+# WAVE Accessibility Evaluation Tool
+
+Download the browser extension(s) from [here](https://wave.webaim.org/extension/).
